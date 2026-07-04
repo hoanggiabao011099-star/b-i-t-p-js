@@ -1,5 +1,20 @@
 
 // --- BÀI 1: Tính Tiền Lương ---
+/**
+ * IPO
+Input: lấy dữ liệu đầu vào
+1 lương 1 ngày 
+2 số ngày làm
+
+Process:(Các bước chương trình)
+B1 Lấy dữ liệu từ người dùng
+- Tạo biến lưu các giá trị người dùng nhập
+- Lưu giá trị nhập từ form 
+B2 Lâp công thức tính toán
+- Tính tổng lương = lương 1 ngày * số ngày làm
+B3 Thông báo cho người dùng thấy kết quả
+output: Hiển thị kết quả
+ */
 // BƯỚC 1: Lấy thẻ form 
 const formBai1 = document.getElementById('formBai1');
 if (formBai1) {
@@ -17,6 +32,19 @@ if (formBai1) {
 }
 
 // --- BÀI 2: Tính Giá Trị Trung Bình ---
+/**
+ * IPO
+Input: lấy dữ liệu đầu vào
+ 5 số thực
+Process:(Các bước chương trình)
+B1 Lấy dữ liệu từ người dùng
+- Tạo biến lưu các giá trị người dùng nhập
+- Lưu giá trị nhập từ form
+B2 Lâp công thức tính toán
+- Tính giá trị trung bình = (số 1 + số 2 + số 3 + số 4 + số 5) / 5
+B3 Thông báo cho người dùng thấy kết quả
+output: Hiển thị kết quả
+ */
 // BƯỚC 1: Lấy thẻ form
 const formBai2 = document.getElementById('formBai2');
 if (formBai2) {
@@ -36,6 +64,19 @@ if (formBai2) {
 }
 
 // --- BÀI 3: Quy Đổi Tiền ---
+/**
+ * IPO
+Input: lấy dữ liệu đầu vào
+    1 số tiền USD
+Process:(Các bước chương trình)
+B1 Lấy dữ liệu từ người dùng
+- Tạo biến lưu các giá trị người dùng nhập
+- Lưu giá trị nhập từ form
+B2 Lâp công thức tính toán
+- Tính số tiền VND = số tiền USD * tỷ giá
+B3 Thông báo cho người dùng thấy kết quả
+output: Hiển thị kết quả
+ */
 // BƯỚC 1: Lấy thẻ form
 const formBai3 = document.getElementById('formBai3');
 if (formBai3) {
@@ -55,6 +96,21 @@ if (formBai3) {
 }
 
 // --- BÀI 4: Diện Tích & Chu Vi Hình Chữ Nhật ---
+/**
+ * IPO
+Input: lấy dữ liệu đầu vào
+    chiều dài
+    chiều rộng
+Process:(Các bước chương trình)
+B1 Lấy dữ liệu từ người dùng
+- Tạo biến lưu các giá trị người dùng nhập
+- Lưu giá trị nhập từ form
+B2 Lâp công thức tính toán
+- Tính diện tích = chiều dài * chiều rộng
+- Tính chu vi = (chiều dài + chiều rộng) * 2
+B3 Thông báo cho người dùng thấy kết quả
+output: Hiển thị kết quả
+ */
 // BƯỚC 1: Lấy thẻ form
 const formBai4 = document.getElementById('formBai4');
 if (formBai4) {
@@ -73,6 +129,21 @@ if (formBai4) {
 }
 
 // --- BÀI 5: Tính Tổng 2 Ký Số ---
+/**
+ * IPO
+Input: lấy dữ liệu đầu vào
+    
+Process:(Các bước chương trình)
+B1 Lấy dữ liệu từ người dùng
+- Tạo biến lưu các giá trị người dùng nhập
+- Lưu giá trị nhập từ form
+B2 Lâp công thức tính toán
+- Tách chữ số hàng chục và hàng đơn vị 
+- cộng hàng chục với hàng đơn 
+B3 Thông báo cho người dùng thấy kết quả
+
+output: Hiển thị kết quả
+ */
 // BƯỚC 1: Lấy thẻ form
 const formBai5 = document.getElementById('formBai5');
 if (formBai5) {
